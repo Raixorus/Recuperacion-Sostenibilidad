@@ -1,0 +1,51 @@
+/* Variables de color */
+:root {
+    --bg-color: #121212; /* Fondo oscuro para ahorrar batería en pantallas OLED */
+    --text-color: #e0e0e0;
+    --accent-color: #4CAF50; /* Verde ecológico */
+}
+
+/* Estilos base */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: system-ui, -apple-system, sans-serif; /* Fuentes del sistema (0 peticiones externas) */
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* Contenedor principal */
+.container {
+    max-width: 600px;
+    text-align: center;
+    border: 1px solid #333;
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+h1 { 
+    color: var(--accent-color); 
+}
+
+/* Estilos del botón */
+button {
+    background-color: var(--accent-color);
+    color: #121212;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: opacity 0.2s;
+}
+
+button:hover { 
+    opacity: 0.8; 
+}
